@@ -1,0 +1,4 @@
+flask
+uvicorn
+asgiref
+psycopg2-binary
